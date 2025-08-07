@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: hktv-merc-faq-crawler
+
+crawler:
+  root-url: https://sites.google.com/view/hktv-merc-faq/
+  home-page-path: hktvmall-%E5%B8%B8%E8%A6%8B%E5%95%8F%E9%A1%8C%E6%90%9C%E5%B0%8B%E5%99%A8
+  max-crawl-depth: 3
+
+file:
+  url:
+    folder: file/url
+    name: urlList
+  html:
+    folder: file/html
+  markdown:
+    folder: file/markdown
+
